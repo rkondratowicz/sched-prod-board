@@ -16,7 +16,10 @@
     <main data-testid="board">
       <div data-testid="loader" class="loader">Loading incidents…</div>
       <p data-testid="empty" class="empty" hidden>No incidents tonight.</p>
-      <ul data-testid="incident-list" class="list"></ul>
+      <div class="workspace">
+        <ul data-testid="incident-list" class="list"></ul>
+        <aside data-testid="incident-panel" class="panel" hidden></aside>
+      </div>
     </main>
     <footer>sched-prod incident board · build <span data-testid="build-sha">__BUILD_SHA__</span></footer>
   </body>
